@@ -97,5 +97,5 @@ st.markdown("---")
 
 st.write("""
 This project shows my ability to quickly build **AI agents** that support **investment research pipelines** and **transaction intelligence**. 
-By analyzing sentiment on financial news (Kenyan stocks, banking, remittances), it automates insights that can make operations faster and more intelligent — exactly the kind of AI-first work Vunoh is looking for in the 12-week internship.
+By analyzing sentiment on financial news (Kenyan stocks, banking, remittances), it automates insights that can make operations faster and more intelligent.
 """)
