@@ -30,7 +30,7 @@ Vunoh connects the Kenyan diaspora to investment, real estate, and financial opp
 
 ## How to Run Locally
 ```bash
-git clone <your-repo>
+git clone <https://github.com/Audrey-Okumu/financial-news-sentiment-analyzer.git>
 cd financial-news-sentiment-analyzer
 pip install -r requirements.txt
 streamlit run app.py
